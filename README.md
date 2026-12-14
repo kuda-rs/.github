@@ -1,2 +1,0 @@
-# .github
-Kuda organization profile
